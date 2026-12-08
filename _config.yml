@@ -121,8 +121,8 @@ author_pubs_details:
                   - name: Katherine Izhikevich
                   - name: Stewart Grant
                   - name: Deian Stefan
-                  - name: Stefan Savage
                   - name: Geoffrey M. Voelker
+                  - name: Stefan Savage
                 venue: the 22nd ACM ASIA Conference on Computer and Communications Security (AsiaCCS '27)
                 venue_short: ACM AsiaCCS
                 year: 2027
